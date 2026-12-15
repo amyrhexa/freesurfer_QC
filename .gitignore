@@ -1,0 +1,8 @@
+build/
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+# Review CSVs before tracking to ensure no restricted subject data is exposed
+*.csv

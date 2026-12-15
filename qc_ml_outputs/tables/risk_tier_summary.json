@@ -1,0 +1,10 @@
+{
+  "top_model_architecture": "RandomForest",
+  "threshold_bypass_tau_low": 0.178,
+  "threshold_high_risk_tau_high": 0.2844489767665936,
+  "count_tier_1_bypass": 549,
+  "count_tier_2_manual_review": 71,
+  "count_tier_3_high_risk": 33,
+  "sensitivity_retained_above_tau_low": 0.4166666666666667,
+  "manual_workload_reduction_pct": 84.07350689127105
+}
